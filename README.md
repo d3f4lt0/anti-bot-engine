@@ -13,7 +13,7 @@
 
 Modern bots are sophisticated — they rotate IPs, spoof headers, and mimic human timing. Standard rate limiters alone are insufficient. This engine layers three complementary defenses into a single composable Go middleware stack, designed to operate at sub-millisecond overhead per request.
 
-**Author:** [d3f4lt](https://github.com/d3f4lt)
+**Author:** [d3f4lt0](https://github.com/d3f4lt0)
 
 ---
 
@@ -149,7 +149,7 @@ anti-bot-engine/
 
 ```bash
 # Clone
-git clone https://github.com/d3f4lt/anti-bot-engine.git
+git clone https://github.com/d3f4lt0/anti-bot-engine.git
 cd anti-bot-engine
 
 # Build and start (app + Redis)
@@ -267,4 +267,4 @@ Order is intentional and matters for performance:
 
 ## License
 
-MIT © [d3f4lt](https://github.com/d3f4lt)
+MIT © [d3f4lt0](https://github.com/d3f4lt0)
